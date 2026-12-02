@@ -1,0 +1,103 @@
+<!--
+File: registro.html
+
+Function: Contains the user registration form.
+Allows students to enter their personal information,
+student ID, semester, school shift, major and password
+to create an account in the bookstore.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+  <div class="login-card">
+    <h2>Sign Up</h2>
+
+    <form id="registroForm" class="row g-3">
+
+    <div class="col-md-6">
+    <label for="nombre" class="form-label">First Name</label>
+    <input type="text" class="form-control" id="nombre" required>
+    </div>
+
+    <div class="col-md-6">
+    <label for="Apellidos" class="form-label">Last Name</label>
+    <input type="text" class="form-control" id="Apellidos" required>
+    </div>
+
+    <div class="col-12">
+    <label for="control" class="form-label">Student ID</label>
+    <input type="text" class="form-control" id="control" required>
+    </div>
+
+    <div class="col-md-6">
+    <label for="semestre" class="form-label">Semester</label>
+    <select id="semestre" class="form-select">
+    <option value="Primero">First</option>
+    <option value="Segundo">Second</option>
+    <option value="Tercero">Third</option>
+    <option value="Cuarto">Fourth</option>
+    <option value="Quinto">Fifth</option>
+    <option value="Sexto">Sixth</option>
+    </select>
+    </div>
+
+    <div class="col-md-6">
+    <label for="turno" class="form-label">School Shift</label>
+    <select id="turno" class="form-select">
+    <option value="Matutino">Morning</option>
+    <option value="Vespertino">Afternoon</option>
+    </select>
+    </div>
+
+    <div class="col-12">
+    <label for="especialidad" class="form-label">Major</label>
+    <select id="especialidad" class="form-select">
+    <option value="Programacion">Programming</option>
+    <option value="Ventas">Sales</option>
+    <option value="Alimentos y bebidas">Food and Beverages</option>
+    <option value="Robotica">Robotics</option>
+    <option value="Gestion turistica">Tourism Management</option>
+    </select>
+    </div>
+
+    <div class="col-12">
+    <label for="password" class="form-label">Password</label>
+    <input type="password" class="form-control" id="password" placeholder="At least 8 characters" minlength="8" required>
+    </div>
+
+    <div class="col-12">
+    <label for="confirmar" class="form-label">Confirm Password</label>
+    <input type="password" class="form-control" id="confirmar" minlength="8" required>
+    </div>
+
+    <div class="col-12">
+    <div class="form-check">
+    <input type="checkbox" id="gridCheck" class="form-check-input" required>
+    <label for="gridCheck" class="form-check-label">Is this information correct?</label>
+    </div>
+    </div>
+
+    <div class="col-12">
+    <button type="submit" class="btn btn-primary btn-login">Confirm</button>
+    </div>
+
+    <div class="col-12 registro">
+    <a href="login.html">Already have an account? Log in</a>
+    </div>
+
+  </form>
+  </div>
+
+  <script src="registro.js"></script>
+</body>
+</html>

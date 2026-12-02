@@ -1,0 +1,157 @@
+<!--
+File: libros1.html
+
+Function: Displays the book catalog for first-semester students.
+Allows users to search for books by major, add books to the cart
+and choose between online and cash payment options.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>School Bookstore</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body class="catalogo-body">
+
+  <header class="barra-superior">
+    <div class="marca">School Bookstore</div>
+    <div class="usuario-barra">
+      <button type="button" id="btnCarrito" class="btn-secundario">Cart (<span id="contadorCarrito">0</span>)</button>
+      <a href="login.html" class="btn-secundario">Log Out</a>
+    </div>
+  </header>
+
+  <main class="contenedor-catalogo">
+    <h2>Available Books</h2>
+
+    <div class="buscador">
+      <input type="text" id="buscarEspecialidad" placeholder="Search by major">
+    </div>
+
+    <div class="grid-libros">
+
+      <div class="tarjeta-libro" data-especialidad="Ventas">
+        <div class="portada-libro">
+          <img src="https://http2.mlstatic.com/D_NQ_NP_991930-MLA112636433859_062026-O.webp" alt="Social Sciences 1">
+        </div>
+        <div class="info-libro">
+          <h3>Social Sciences</h3>
+          <p class="autor-libro">Mariana Hernandez López</p>
+          <div class="pie-libro">
+            <span class="precio-libro">$250.00</span>
+            <button type="button" class="btn-comprar">Buy</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="tarjeta-libro" data-especialidad="Gestion turistica">
+        <div class="portada-libro">
+          <img src="https://imgv2-2-f.scribdassets.com/img/document/978730508/original/c6c71895eb/1?v=1" alt="Boarding Pass 1">
+        </div>
+        <div class="info-libro">
+          <h3>Boarding Pass 1</h3>
+          <p class="autor-libro">Delta Learing</p>
+          <div class="pie-libro">
+            <span class="precio-libro">$250.00</span>
+            <button type="button" class="btn-comprar">Buy</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="tarjeta-libro" data-especialidad="Programacion">
+        <div class="portada-libro">
+          <img src="https://libreriacienciaycultura.vercel.app/assets/img/aplicaciones_administracion.png" alt="Philosophical Thinking and Humanities 1">
+        </div>
+        <div class="info-libro">
+          <h3>Philosophical Thinking and Humanities 1</h3>
+          <p class="autor-libro">Frida Nolasco Gálvez</p>
+          <div class="pie-libro">
+            <span class="precio-libro">$250.00</span>
+            <button type="button" class="btn-comprar">Buy</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="tarjeta-libro" data-especialidad="Robotica">
+        <div class="portada-libro">
+          <img src="https://libreriacienciaycultura.vercel.app/assets/img/aplicaciones_administracion.png" alt="Natural, Experimental Sciences and Technology 1">
+        </div>
+        <div class="info-libro">
+          <h3>Natural, Experimental Sciences and Technology 1</h3>
+          <p class="autor-libro">Patricia González Rosas</p>
+          <div class="pie-libro">
+            <span class="precio-libro">$250.00</span>
+            <button type="button" class="btn-comprar">Buy</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="tarjeta-libro" data-especialidad="Alimentos">
+        <div class="portada-libro">
+          <img src="https://libreriacienciaycultura.vercel.app/assets/img/aplicaciones_administracion.png" alt="Language and Communication 1">
+        </div>
+        <div class="info-libro">
+          <h3>Language and Communication 1</h3>
+          <p class="autor-libro">Maria del Rocio Carranza Brito</p>
+          <div class="pie-libro">
+            <span class="precio-libro">$250.00</span>
+            <button type="button" class="btn-comprar">Buy</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="tarjeta-libro" data-especialidad="Programacion">
+        <div class="portada-libro">
+          <img src="https://libreriacienciaycultura.vercel.app/assets/img/aplicaciones_administracion.png" alt="Mathematical Thinking 1">
+        </div>
+        <div class="info-libro">
+          <h3>Mathematical Thinking 1</h3>
+          <p class="autor-libro">Noel Alejandro García Rios</p>
+          <div class="pie-libro">
+            <span class="precio-libro">$250.00</span>
+            <button type="button" class="btn-comprar">Buy</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <section class="carrito-container">
+      <h2>Payment Options</h2>
+
+      <button type="button" id="btnLinea">
+        Pay Online
+      </button>
+
+      <button type="button" id="btnEfectivo">
+        Pay in Cash
+      </button>
+
+      <div id="pagoLinea" style="display: none;">
+        <h3>Online Payment</h3>
+
+        <p>Cardholder Name:</p>
+        <input type="text" id="nombreTarjeta" placeholder="Name">
+
+        <p>Card Number:</p>
+        <input type="text" id="numeroTarjeta" placeholder="Card Details">
+
+        <p>Expiration Date:</p>
+        <input type="text" id="fecha" placeholder="MM/YY">
+
+        <p>CVV:</p>
+        <input type="text" id="cvv" placeholder="CVV">
+
+        <button type="button" id="confirmarLinea">
+          Confirm Order
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="libros.js"></script>
+</body>
+</html>
