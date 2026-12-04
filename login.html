@@ -1,0 +1,62 @@
+
+<!--
+File: login.html
+
+Function: Contains the structure of the login page.
+Allows users to enter their student ID and password
+to access the bookstore. It also includes a link
+to register new users.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-card">
+        <h2>Log In</h2>
+        <form id="loginForm" class="row g-3">
+            <div class="col-12">
+                <label for="studentID" class="form-label">Student ID</label>
+                <input
+                    type="text"
+                    class="form-control"
+                    id="studentID"
+                    placeholder="Student ID"
+                    required
+                >
+            </div>
+
+            <div class="col-12">
+                <label for="password" class="form-label">Password</label>
+                <input
+                    type="password"
+                    class="form-control"
+                    id="password"
+                    placeholder="Your password"
+                    required
+                >
+            </div>
+
+            <div class="col-12">
+                <button type="submit" class="btn btn-primary btn-login">
+                    Log In
+                </button>
+            </div>
+
+            <div class="col-12 registration">
+                <a href="registration.html">
+                    Don't have an account? Sign Up
+                </a>
+            </div>
+        </form>
+    </div>
+    <script src="login.js"></script>
+</body>
+</html>

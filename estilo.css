@@ -1,0 +1,346 @@
+
+/*
+File: style.css
+
+Function: Contains the visual styles of the bookstore.
+Defines the colors, backgrounds, sizes, spacing, buttons and layouts
+of the login, catalog and shopping cart pages.
+
+It also establishes the visual effects of buttons and book cards
+when the user interacts with them.
+*/
+
+
+body {
+    background: linear-gradient(132deg, #feb6de, #ff93c3);
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    padding: 30px;
+    border-radius: 15px;
+    background-color: rgb(246, 142, 184);
+    box-shadow: 0 8px 25px rgba(255, 147, 206, 0.8);
+    box-sizing: border-box;
+}
+
+
+.login-card h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #000;
+}
+
+
+.btn-login {
+    width: 100%;
+    margin-top: 10px;
+}
+
+
+.registration {
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+.login-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+
+.login-card label {
+    display: block;
+    margin-bottom: 4px;
+    text-align: left;
+}
+
+
+.login-card input.form-control {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+.catalog-body {
+    background-color: #eef3f8;
+}
+
+
+.top-bar {
+    background-color: #2c3e50;
+    color: white;
+    padding: 14px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.brand {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+.user-bar {
+    display: flex;
+    gap: 10px;
+}
+
+
+.secondary-btn {
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    padding: 8px 14px;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+.secondary-btn:hover {
+    background-color: rgba(255,255,255,0.15);
+}
+
+
+.catalog-container {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+
+.catalog-container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+.books-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+
+.book-card {
+    background: white;
+    width: 260px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,.15);
+    transition: transform .2s;
+}
+
+
+.book-card:hover {
+    transform: translateY(-5px);
+}
+
+
+.book-cover {
+    width: 100%;
+    height: 350px;
+    background: white;
+}
+
+
+.book-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+
+.book-info {
+    padding: 15px;
+}
+
+
+.book-info h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+}
+
+
+.book-author {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+
+.book-price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #111;
+}
+
+
+.cart-container {
+    margin-top: 40px;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,.12);
+    text-align: center;
+}
+
+
+.cart-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+
+.btn-remove,
+.btn-clear,
+.btn-online,
+.btn-cash {
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+
+.btn-remove {
+    background: #dc3545;
+}
+
+
+.btn-remove:hover {
+    background: #b02a37;
+}
+
+
+.btn-clear {
+    background: #6c757d;
+}
+
+
+.btn-clear:hover {
+    background: #565e64;
+}
+
+
+.btn-online {
+    background: #198754;
+}
+
+
+.btn-online:hover {
+    background: #146c43;
+}
+
+
+.btn-cash {
+    background: #fd7e14;
+}
+
+
+.btn-cash:hover {
+    background: #ca6510;
+}
+
+
+.cart-panel {
+    background: white;
+    width: 90%;
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.2);
+}
+
+
+.cart-item {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+
+#cartTotal {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+
+#btnOnline,
+#btnCash,
+#confirmOnline {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 20px;
+    background-color: #c66f83;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin: 5px;
+}
+
+
+#btnOnline:hover,
+#btnCash:hover,
+#confirmOnline:hover {
+    background-color: #a94f68;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+#btnOnline:active,
+#btnCash:active,
+#confirmOnline:active {
+    transform: scale(0.96);
+}
+
+
+#searchMajor {
+    padding: 10px;
+    border: 2px solid #c66f83;
+    border-radius: 10px;
+    background: #fff0f3;
+}
+
+
+.cart-container {
+    background: #f4cbd4;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+
+#btnOnline,
+#btnCash,
+#confirmOnline {
+    background: #c66f83;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 15px;
+    cursor: pointer;
+}

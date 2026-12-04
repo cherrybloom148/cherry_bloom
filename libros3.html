@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Librería Escolar</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body class="catalogo-body">
+
+  <header class="barra-superior">
+    <div class="marca">Libreria Escolar</div>
+    <div class="usuario-barra">
+      <button type="button" id="btnCarrito" class="btn-secundario">Carrito (<span id="contadorCarrito">0</span>)</button>
+      <a href="login.html" class="btn-secundario">Salir</a>
+    </div>
+  </header>
+
+  <main class="contenedor-catalogo">
+    <h2>Libros disponibles</h2>
+
+    <div class="grid-libros">
+      <div class="tarjeta-libro">
+        <div class="portada-libro">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.TcaUrJvOb8PUlmeMISXoeQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Temas selectos de matematicas II">
+        </div>
+        <div class="info-libro">
+          <h3>libros3</h3>
+          <p class="autor-libro">Noel Alejandro Garcia Rios</p>
+          <div class="pie-libro">
+            <span class="precio-libro">$250.00</span>
+            <button type="button" class="btn-comprar">Comprar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="tarjeta-libro">
+        <div class="portada-libro">
+          <img src="https://imgv2-2-f.scribdassets.com/img/document/978730508/original/c6c71895eb/1?v=1" alt="Boarding Pass 5">
+        </div>
+        <div class="info-libro">
+          <h3>libros3</h3>
+          <p class="autor-libro">Dante R. Segura</p>
+          <div class="pie-libro">
+            <span class="precio-libro">$250.00</span>
+            <button type="button" class="btn-comprar">Comprar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="tarjeta-libro">
+        <div class="portada-libro">
+          <img src="https://libreriacienciaycultura.vercel.app/assets/img/aplicaciones_administracion.png" alt="Historia de México II">
+        </div>
+        <div class="info-libro">
+          <h3>libros3</h3>
+          <p class="autor-libro">Patricia González Rosas</p>
+          <div class="pie-libro">
+            <span class="precio-libro">$250.00</span>
+            <button type="button" class="btn-comprar">Comprar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="tarjeta-libro">
+        <div class="portada-libro">
+          <img src="https://libreriacienciaycultura.vercel.app/assets/img/aplicaciones_administracion.png" alt="Historia de México II">
+        </div>
+        <div class="info-libro">
+          <h3>Aplicaciones de la Administración</h3>
+          <p class="autor-libro">Patricia González Rosas</p>
+          <div class="pie-libro">
+            <span class="precio-libro">$250.00</span>
+            <button type="button" class="btn-comprar">Comprar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="tarjeta-libro">
+        <div class="portada-libro">
+          <img src="https://libreriacienciaycultura.vercel.app/assets/img/aplicaciones_administracion.png" alt="Historia de México II">
+        </div>
+        <div class="info-libro">
+          <h3>Aplicaciones de la Administración</h3>
+          <p class="autor-libro">Patricia González Rosas</p>
+          <div class="pie-libro">
+            <span class="precio-libro">$250.00</span>
+            <button type="button" class="btn-comprar">Comprar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="tarjeta-libro">
+        <div class="portada-libro">
+          <img src="https://libreriacienciaycultura.vercel.app/assets/img/aplicaciones_administracion.png" alt="Historia de México II">
+        </div>
+        <div class="info-libro">
+          <h3>Aplicaciones de la Administración</h3>
+          <p class="autor-libro">Patricia González Rosas</p>
+          <div class="pie-libro">
+            <span class="precio-libro">$250.00</span>
+            <button type="button" class="btn-comprar">Comprar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  <section class="carrito-container">
+    <h2>Opciones de pago</h2>
+    <button type="button" id="btnLinea">
+        Pagar en línea
+    </button>
+    <button type="button" id="btnEfectivo">
+        Pagar en efectivo
+    </button>
+
+    <div id="pagoLinea" style="display: none;">
+        <h3>Pago en línea</h3>
+        <p>Nombre del titular:</p>
+        <input type="text" id="nombreTarjeta" placeholder="Nombre">
+        <p>Número de tarjeta:</p>
+        <input type="text" id="numeroTarjeta" placeholder="Datos">
+        <p>Fecha de vencimiento:</p>
+        <input type="text" id="fecha" placeholder="MM/AA">
+        <p>CVV:</p>
+        <input type="text" id="cvv" placeholder="CVV">
+        <button type="button" id="confirmarLinea">
+            Confirmar pedido
+        </button>
+    </div>
+</section>
+  </main>
+<script src="libros.js"></script>
+</body>
+</html>

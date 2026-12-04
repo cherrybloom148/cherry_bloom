@@ -1,0 +1,106 @@
+
+<!--
+File: registration.html
+
+Function: Contains the user registration form.
+Allows students to enter their personal information,
+student ID, semester, school shift, major and password
+to create an account in the bookstore.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="login-card">
+    <h2>Sign Up</h2>
+
+    <form id="registrationForm" class="row g-3">
+
+      <div class="col-md-6">
+        <label for="name" class="form-label">First Name</label>
+        <input type="text" class="form-control" id="name" required>
+      </div>
+
+      <div class="col-md-6">
+        <label for="lastName" class="form-label">Last Name</label>
+        <input type="text" class="form-control" id="lastName" required>
+      </div>
+
+      <div class="col-12">
+        <label for="studentID" class="form-label">Student ID</label>
+        <input type="text" class="form-control" id="studentID" required>
+      </div>
+
+      <div class="col-md-6">
+        <label for="semester" class="form-label">Semester</label>
+        <select id="semester" class="form-select">
+          <option value="First">First</option>
+          <option value="Second">Second</option>
+          <option value="Third">Third</option>
+          <option value="Fourth">Fourth</option>
+          <option value="Fifth">Fifth</option>
+          <option value="Sixth">Sixth</option>
+        </select>
+      </div>
+
+      <div class="col-md-6">
+        <label for="shift" class="form-label">School Shift</label>
+        <select id="shift" class="form-select">
+          <option value="Morning">Morning</option>
+          <option value="Afternoon">Afternoon</option>
+        </select>
+      </div>
+
+      <div class="col-12">
+        <label for="major" class="form-label">Major</label>
+        <select id="major" class="form-select">
+          <option value="Programming">Programming</option>
+          <option value="Sales">Sales</option>
+          <option value="Food and Beverages">Food and Beverages</option>
+          <option value="Robotics">Robotics</option>
+          <option value="Tourism Management">Tourism Management</option>
+        </select>
+      </div>
+
+      <div class="col-12">
+        <label for="password" class="form-label">Password</label>
+        <input type="password" class="form-control" id="password" placeholder="At least 8 characters" minlength="8" required>
+      </div>
+
+      <div class="col-12">
+        <label for="confirmPassword" class="form-label">Confirm Password</label>
+        <input type="password" class="form-control" id="confirmPassword" minlength="8" required>
+      </div>
+
+      <div class="col-12">
+        <div class="form-check">
+          <input type="checkbox" id="gridCheck" class="form-check-input" required>
+          <label for="gridCheck" class="form-check-label">Is this information correct?</label>
+        </div>
+      </div>
+
+      <div class="col-12">
+        <button type="submit" class="btn btn-primary btn-login">Confirm</button>
+      </div>
+
+      <div class="col-12 registration">
+        <a href="login.html">Already have an account? Log in</a>
+      </div>
+
+    </form>
+  </div>
+
+  <script src="registration.js"></script>
+
+</body>
+</html>
